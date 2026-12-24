@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source srcset="assets/craozy-neon.webp" type="image/webp">
-    <img alt="Cartel de neón de craozy: espiral verde y letras blancas sobre una pared de ladrillos" src="assets/craozy-neon.gif" width="800">
+    <source srcset="assets/craozy-c-animado.svg" type="image/svg+xml">
+    <img alt="Logo de craozy: una C verde azulada atravesada por un latido verde lima" src="assets/craozy-c.gif" width="400">
   </picture>
 </p>
 
