@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" role="img" aria-label="smooty">
+  <title>smooty</title>
+  <rect x="1" y="1" width="30" height="30" rx="7" fill="#ecab43"/>
+  <circle cx="22" cy="16" r="5" fill="#f5e6c6"/>
+  <path d="M1 22Q6 16 12 20T23 19T31 21V24A7 7 0 0 1 24 31H8A7 7 0 0 1 1 24Z" fill="#e06e57"/>
+  <path d="M1 26Q9 22 17 26T31 25A7 7 0 0 1 24 31H8A7 7 0 0 1 1 26Z" fill="#7f4c36"/>
+  <rect x="1" y="1" width="30" height="30" rx="7" fill="none" stroke="#0d1a25" stroke-width="2"/>
+  <rect x="8" y="4" width="16" height="11" rx="3.5" fill="#182b3b"/>
+  <circle cx="13" cy="9.5" r="2" fill="#e06e57"/>
+  <rect x="17" y="8.5" width="4" height="2" rx="1" fill="#f5e6c6"/>
+</svg>

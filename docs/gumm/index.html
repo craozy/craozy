@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>gumm</title>
+<meta name="description" content="Instalá CachyOS desde la terminal, a tu manera y sin programas de más.">
+<link rel="canonical" href="https://craozy.dev/gumm/">
+<link rel="icon" type="image/svg+xml" href="icono.svg">
+<link rel="apple-touch-icon" href="../icono.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://craozy.dev/gumm/">
+<meta property="og:title" content="gumm">
+<meta property="og:description" content="Instalá CachyOS desde la terminal, a tu manera y sin programas de más.">
+<meta property="og:image" content="https://craozy.dev/gumm/compartir.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Nunito:wght@500;700;800;900&family=Pixelify+Sans:wght@600&display=swap">
+<link rel="stylesheet" href="../estilo.css">
+</head>
+<body data-raiz="../">
+<div class="bar">
+  <div class="izq"><a data-ta class="isla casa" href="../" aria-label="Volver al inicio"><img src="../icono.png" alt="" width="34" height="34"></a><nav data-ta class="isla esp" aria-label="Secciones"><a data-ta href="#inicio" aria-label="gumm" aria-current="true"><i></i></a><a data-ta href="#usar" aria-label="Cómo funciona"><i></i></a><a data-ta href="#armar" aria-label="Armá tu instalación"><i></i></a><a data-ta href="#pantallas" aria-label="Las pantallas"><i></i></a><a data-ta href="#windows" aria-label="Si vas a dejar Windows"><i></i></a><a data-ta href="#detalles" aria-label="Los detalles"><i></i></a></nav></div>
+  <div class="isla" id="hora"></div>
+  <div class="der"><nav data-ta class="isla pro" aria-label="Proyectos"><a href="../gumm/" aria-current="page">gumm</a><a href="../smooty/">smooty</a><a class="gh" href="https://github.com/craozy">GitHub</a></nav>
+  <div class="isla idi"><span aria-hidden="true">ES</span><select id="idioma" data-ta aria-label="Idioma"></select></div></div>
+</div>
+
+<main>
+<section class="gumm ghero" id="inicio"><div class="in">
+  <h1><img data-ta src="../gumm.svg" alt="Logo de gumm" width="604" height="528"><span data-t>Instalá CachyOS desde la terminal, a tu manera</span></h1>
+  <div class="caja">
+    <p data-t>gumm te lleva por pantallas simples para elegir cada parte del sistema. Al final instala solo lo que marcaste.</p>
+    <div class="cmd"><code>curl -fsSL https://install.craozy.dev/omm | bash</code><button data-t data-copy>Copiar</button></div>
+    <small data-t>Se corre desde el pendrive de CachyOS, en una PC de 64 bits con UEFI. Instalar un sistema puede borrar datos: hacé una copia antes.</small>
+    <div class="btns"><a data-t class="btn" href="#armar">Armá tu instalación</a><a data-t class="btn b2" href="https://github.com/craozy/gumm">Código de gumm</a></div>
+  </div>
+</div></section>
+
+<section class="band gumm" id="usar"><div class="in g1 rev">
+  <picture class="demo"><source srcset="../demo.png" media="(prefers-reduced-motion:reduce)"><img data-ta src="../demo.gif" width="1040" height="848" alt="Recorrido por las pantallas de gumm, de la bienvenida a la instalación"></picture>
+  <div><h2 data-t>Cómo funciona</h2>
+  <ol class="pasos">
+    <li data-t><b>Arrancás el pendrive</b>Con la ISO de CachyOS y conexión a internet.</li>
+    <li data-t><b>Elegís cada parte</b>Hasta acá el disco no se toca.</li>
+    <li data-t><b>Confirmás</b>Ves un resumen de todo lo que se va a borrar o formatear.</li>
+    <li data-t><b>gumm instala</b>Si falla un extra, sigue y te avisa cuál fue.</li>
+  </ol>
+  <small class="noes" data-t>Las pantallas de gumm están en español.</small></div>
+</div></section>
+
+<section class="band gumm g-cl" id="armar"><div class="in arma">
+  <div><h2 data-t>Armá tu instalación</h2><p data-t class="baj">Son algunas de las opciones de gumm. Acá no se instala nada.</p><div id="grupos"></div></div>
+  <div class="term" aria-live="polite"><header><span>gumm</span><span aria-hidden="true"><i></i><i></i><i></i></span></header><div><b data-t>Revisá antes de instalar</b><dl id="res"></dl><p class="av" id="av"></p></div></div>
+</div></section>
+
+<section class="band gumm" id="pantallas"><div class="in">
+  <div class="tit"><h2 data-t>Las pantallas</h2><div class="fl"><button data-ta id="ant" aria-label="Anterior">←</button><button data-ta id="sig" aria-label="Siguiente">→</button></div></div>
+  <ul class="tira" id="tira" tabindex="0" data-ta aria-label="Las pantallas"><li><img data-ta src="disco-windows.webp" alt="Disco, junto a Windows" width="1100" height="897" loading="lazy"><b data-t>Disco, junto a Windows</b><span data-t>Las particiones de Windows dicen "no se toca".</span></li><li><img data-ta src="disco-manual.webp" alt="Disco, manual" width="1100" height="897" loading="lazy"><b data-t>Disco, manual</b><span data-t>Elegís qué hacer con cada partición.</span></li><li><img data-ta src="entorno.webp" alt="Entorno" width="1100" height="897" loading="lazy"><b data-t>Entorno</b><span data-t>Un dibujo muestra cómo acomoda las ventanas cada uno.</span></li><li><img data-ta src="shell.webp" alt="Shell del escritorio" width="1100" height="897" loading="lazy"><b data-t>Shell del escritorio</b><span data-t>Trae la barra, los menús y los avisos ya configurados.</span></li><li><img data-ta src="paquetes.webp" alt="Paquetes extra" width="1100" height="897" loading="lazy"><b data-t>Paquetes extra</b><span data-t>Prendés solo las fichas que vas a usar.</span></li><li><img data-ta src="confirmar.webp" alt="Confirmación" width="1100" height="897" loading="lazy"><b data-t>Confirmación</b><span data-t>Todo lo elegido, antes de tocar el disco.</span></li></ul>
+</div></section>
+
+<section class="band gumm g-os" id="windows"><div class="in g1">
+  <div><h2 data-t>Si vas a dejar Windows</h2><p data-t>gumm puede usar solo el espacio libre del disco y sumar Windows al menú de arranque. Las particiones de Windows no se pueden borrar ni formatear.</p></div>
+  <ol class="num">
+    <li data-t><b>Achicá Windows</b>Desde Windows, en "Administración de discos". Hacen falta al menos 20 GB libres.</li>
+    <li data-t><b>Desactivá el "Inicio rápido"</b>Así no se dañan los archivos de Windows.</li>
+    <li data-t><b>Tené a mano la clave de BitLocker</b>Solo si lo usás.</li>
+    <li data-t><b>Elegí "Junto a Windows"</b>En la pantalla de disco de gumm.</li>
+  </ol>
+</div></section>
+
+<section class="band gumm" id="detalles"><div class="in">
+  <div class="dos">
+    <div><h2 data-t>Qué se instala siempre</h2><dl class="lis">
+      <dt data-t>Sistema</dt><dd data-t>Base, firmware, NetworkManager, sudo, paru y los repositorios de CachyOS.</dd>
+      <dt data-t>Sonido</dt><dd data-t>PipeWire con WirePlumber.</dd>
+      <dt data-t>Inicio de sesión</dt><dd data-t>greetd con tuigreet.</dd>
+      <dt data-t>Memoria de intercambio</dt><dd data-t>zram, que usa la RAM y no ocupa una partición.</dd></dl></div>
+    <div><h2 data-t>Lo que no hace</h2><ul class="lis">
+      <li data-t>No instala en modo BIOS (Legacy).</li><li data-t>No cifra el disco.</li><li data-t>No configura Secure Boot.</li><li data-t>No achica la partición de Windows: hay que hacerlo antes, desde Windows.</li></ul></div>
+  </div>
+  <div class="dos">
+    <div><h2 data-t>Probarlo sin riesgo</h2><p data-t>Con Go instalado y desde la carpeta del proyecto, el modo demo usa una PC de ejemplo y no ejecuta ningún comando.</p><div class="cmd"><code>go run ./cmd/gumm --demo</code><button data-t data-copy>Copiar</button></div>
+    <p data-t>Para ver qué haría en tu PC, también sin ejecutar nada:</p><div class="cmd"><code>go run ./cmd/gumm --dry-run</code><button data-t data-copy>Copiar</button></div></div>
+    <div><h2 data-t>Si algo falla</h2><p data-t>La instalación se detiene en el paso que falló y muestra el error. El detalle queda en <code>/tmp/gumm.log</code>, sin las contraseñas.</p><p data-t>Ese archivo se pierde al reiniciar: copialo antes si lo querés compartir.</p>
+    <div class="btns"><a data-t class="btn" href="https://github.com/craozy/gumm/issues">Avisar un error en gumm</a></div></div>
+  </div>
+</div></section>
+</main>
+<footer><div class="in"><a data-ta href="../" aria-label="Inicio"><img src="../logo-claro.svg" alt="Craozy" width="200" height="91"></a>
+<nav data-ta aria-label="Enlaces"><a href="https://github.com/craozy">github.com/craozy</a><a data-t href="https://github.com/craozy/gumm/issues">Avisar un error en gumm</a><a data-t href="https://github.com/craozy/smooty/issues">Avisar un error en smooty</a></nav></div></footer>
+
+<script src="../idiomas.js"></script>
+<script src="../base.js"></script>
+<script src="gumm.js"></script>
+</body>
+</html>
