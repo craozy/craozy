@@ -191,7 +191,7 @@ small{display:block;font-size:15px;margin-top:10px}
 .chat li{justify-self:start;background:var(--isla2);border-radius:20px 20px 20px 6px;padding:11px 18px}.chat .yo{justify-self:end;background:var(--ac);color:var(--onac);border-radius:20px 20px 6px 20px}
 .cols{columns:2;column-gap:clamp(32px,5vw,72px)}.cols li{break-inside:avoid}ul.lis.cols li{margin-top:0;padding-block:11px}.lis+p,.lis+.btns{margin-top:20px}
 #busca{font:700 16px Nunito,sans-serif;height:48px;width:min(320px,100%);border:0;border-radius:24px;padding:0 20px;background:var(--chip);color:var(--ink)}#busca::placeholder{color:var(--soft);opacity:1}
-.stack .cmd{border:0;border-radius:20px;overflow:hidden;background:#0d1a25;color:#f5e6c6}.stack .cmd pre{flex:1;margin:0;padding:16px;font-size:14px;line-height:1.7;white-space:pre-wrap;overflow-wrap:anywhere}.stack .cmd button{background:#fbeecb;color:#182b3b}
+.stack .cmd{border:0;border-radius:20px;overflow:hidden;background:#0d1a25;color:#f5e6c6}.stack .cmd button{background:#fbeecb;color:#182b3b}
 .stack .g1{align-items:start}.stack .g1 p{margin-top:16px}
 @media(max-width:860px){.dos,.g1.rev{grid-template-columns:minmax(0,1fr)}.trae{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.casa+.esp{display:none}.trae,.cols{grid-template-columns:minmax(0,1fr);columns:1}.shero{padding-bottom:28px}.shero .hills{height:60%;min-height:0}.shero .fondos{width:100%}.temas{border-radius:28px}.ghero{padding-top:84px}}

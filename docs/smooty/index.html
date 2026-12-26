@@ -65,14 +65,15 @@
 
 <section class="band stack" id="instalar"><div class="in g1">
   <div><h2 data-t>Instalarla</h2>
-    <div class="cmd"><pre>git clone https://github.com/craozy/smooty
-cd smooty
-./install.sh</pre><button data-t data-copy>Copiar</button></div>
+    <div class="cmd"><code>curl -fsSL https://install.craozy.dev/smooty | bash</code><button data-t data-copy>Copiar</button></div>
     <p data-t>Hace falta un sistema con pacman, como Arch o CachyOS, y al menos uno de los cuatro compositores. Se corre con tu usuario, no como root.</p>
+    <p data-t>Para ver qué haría, sin tocar nada:</p>
+    <div class="cmd"><code>curl -fsSL https://install.craozy.dev/smooty | bash -s -- --dry-run</code><button data-t data-copy>Copiar</button></div>
+    <p data-t>Al final del comando le podés pasar estas opciones:</p>
     <dl class="lis"><dt><code>--dry-run</code></dt><dd data-t>Muestra lo que haría, sin hacer nada.</dd><dt><code>--no-greeter</code></dt><dd data-t>No cambia la pantalla de inicio de sesión.</dd><dt><code>--yes</code></dt><dd data-t>Responde que sí a todo y al final reinicia.</dd></dl>
     <p data-t>También la podés elegir dentro de <a href="../gumm/">gumm</a>, como shell del escritorio.</p></div>
   <ol class="num">
-    <li data-t><b>Revisa el equipo</b>Corta si falta pacman o un compositor.</li>
+    <li data-t><b>Baja smooty y revisa el equipo</b>Corta si falta pacman o un compositor.</li>
     <li data-t><b>Instala lo que falta y compila</b>Si la compilación falla, corta antes de copiar Smooty.</li>
     <li data-t><b>Configura los compositores</b>Si un archivo tiene cambios tuyos, pregunta y guarda una copia.</li>
     <li data-t><b>Prepara la pantalla de inicio</b>Si algo falla ahí, entra tuigreet de respaldo, así siempre podés iniciar sesión.</li>
