@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>smooty</title>
+<meta name="description" content="Una shell de escritorio para Wayland. Anda en Hyprland, Niri, Sway y Mango.">
+<link rel="canonical" href="https://craozy.dev/smooty/">
+<link rel="icon" type="image/svg+xml" href="icono.svg">
+<link rel="apple-touch-icon" href="../icono.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://craozy.dev/smooty/">
+<meta property="og:title" content="smooty">
+<meta property="og:description" content="Una shell de escritorio para Wayland. Anda en Hyprland, Niri, Sway y Mango.">
+<meta property="og:image" content="https://craozy.dev/smooty/compartir.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Nunito:wght@500;700;800;900&family=Pixelify+Sans:wght@600&display=swap">
+<link rel="stylesheet" href="../estilo.css">
+</head>
+<body data-raiz="../">
+<div class="bar">
+  <div class="izq"><a data-ta class="isla casa" href="../" aria-label="Volver al inicio"><img src="../icono.png" alt="" width="34" height="34"></a><nav data-ta class="isla esp" aria-label="Secciones"><a data-ta href="#inicio" aria-label="smooty" aria-current="true"><i></i></a><a data-ta href="#trae" aria-label="Qué trae"><i></i></a><a data-ta href="#ia" aria-label="Inteligencia artificial"><i></i></a><a data-ta href="#atajos" aria-label="Atajos"><i></i></a><a data-ta href="#instalar" aria-label="Instalarla"><i></i></a><a data-ta href="#limites" aria-label="Qué falta"><i></i></a></nav></div>
+  <div class="isla" id="hora"></div>
+  <div class="der"><nav data-ta class="isla pro" aria-label="Proyectos"><a href="../gumm/">gumm</a><a href="../smooty/" aria-current="page">smooty</a><a class="gh" href="https://github.com/craozy">GitHub</a></nav>
+  <div class="isla idi"><span aria-hidden="true">ES</span><select id="idioma" data-ta aria-label="Idioma"></select></div></div>
+</div>
+
+<main>
+<section class="hero shero" id="inicio">
+  <svg class="hills" viewBox="0 0 1600 600" preserveAspectRatio="none" aria-hidden="true"><path style="fill:var(--h1)" d="M0 600V128L0 128L20 128L40 129L60 127L80 124L100 126L120 133L140 141L160 143L180 139L200 134L220 132L240 133L260 132L280 129L300 128L320 134L340 148L360 164L380 175L400 183L420 193L440 204L460 213L480 215L500 210L520 205L540 205L560 208L580 210L600 208L620 205L640 207L660 211L680 212L700 204L720 191L740 179L760 170L780 161L800 150L820 138L840 130L860 131L880 137L900 142L920 143L940 143L960 145L980 149L1000 150L1020 144L1040 135L1060 130L1080 131L1100 135L1120 136L1140 135L1160 135L1180 140L1200 144L1220 143L1240 134L1260 121L1280 111L1300 104L1320 97L1340 87L1360 79L1380 76L1400 82L1420 91L1440 98L1460 100L1480 103L1500 109L1520 116L1540 120L1560 118L1580 118L1600 123V600Z"/><path style="fill:var(--h2)" d="M0 600V203L0 203L20 196L40 196L60 200L80 203L100 203L120 204L140 207L160 211L180 213L200 210L220 206L240 204L260 208L280 213L300 217L320 219L340 223L360 230L380 237L400 240L420 236L440 231L460 226L480 224L500 221L520 215L540 209L560 209L580 215L600 222L620 227L640 229L660 231L680 237L700 242L720 244L740 242L760 241L780 245L800 253L820 262L840 268L860 274L880 282L900 292L920 300L940 301L960 296L980 291L1000 287L1020 284L1040 278L1060 270L1080 263L1100 262L1120 264L1140 265L1160 262L1180 256L1200 252L1220 249L1240 246L1260 238L1280 229L1300 223L1320 223L1340 227L1360 230L1380 232L1400 235L1420 240L1440 247L1460 250L1480 247L1500 240L1520 234L1540 231L1560 228L1580 223L1600 217V600Z"/><path style="fill:var(--h3)" d="M0 600V352L0 352L20 356L40 355L60 354L80 355L100 359L120 365L140 369L160 372L180 377L200 385L220 393L240 396L260 395L280 391L300 387L320 384L340 379L360 371L380 363L400 359L420 358L440 359L460 357L480 353L500 350L520 349L540 348L560 343L580 336L600 329L620 326L640 328L660 329L680 330L700 331L720 335L740 342L760 347L780 348L800 344L820 340L840 338L860 336L880 331L900 325L920 320L940 319L960 322L980 323L1000 322L1020 319L1040 317L1060 317L1080 315L1100 311L1120 304L1140 301L1160 302L1180 307L1200 312L1220 317L1240 322L1260 332L1280 342L1300 350L1320 354L1340 354L1360 356L1380 359L1400 362L1420 363L1440 362L1460 364L1480 369L1500 376L1520 379L1540 379L1560 376L1580 375L1600 374V600Z"/><path style="fill:var(--h4)" d="M0 600V485L0 485L20 483L40 480L60 478L80 476L100 472L120 465L140 456L160 450L180 448L200 447L220 445L240 444L260 444L280 447L300 451L320 452L340 450L360 447L380 446L400 446L420 446L440 444L460 442L480 443L500 446L520 450L540 451L560 450L580 448L600 447L620 445L640 441L660 434L680 428L700 425L720 425L740 426L760 426L780 426L800 428L820 433L840 438L860 439L880 439L900 439L920 441L940 444L960 447L980 449L1000 452L1020 458L1040 466L1060 474L1080 478L1100 479L1120 480L1140 482L1160 482L1180 479L1200 474L1220 470L1240 469L1260 470L1280 471L1300 470L1320 469L1340 470L1360 472L1380 473L1400 470L1420 465L1440 462L1460 461L1480 462L1500 461L1520 461L1540 462L1560 467L1580 473L1600 476V600Z"/></svg>
+  <div class="in">
+    <div class="s1">
+      <h1><img src="logo-claro.svg" data-logo="logo-claro.svg logo-oscuro.svg" alt="smooty" width="1422" height="330"><span data-t>Una shell de escritorio para Wayland</span></h1>
+      <div><p data-t>Pone la barra, los paneles, el lanzador, el bloqueo y los ajustes. Saca los colores del fondo de pantalla y anda en Hyprland, Niri, Sway y Mango.</p>
+      <div class="btns"><a data-t class="btn a" href="#instalar">Instalarla</a><a data-t class="btn" href="https://github.com/craozy/smooty">Código de smooty</a></div></div>
+    </div>
+    <div class="pc" id="pc">
+    <div class="b"><button data-t data-p="mus">Música</button><button data-p="dash" class="hh"></button><button data-t data-p="ctl">Control</button></div>
+    <div class="win"><b>~ ❯</b> fastfetch<dl><dt data-t>sistema</dt><dd>CachyOS</dd><dt data-t>gestor</dt><dd>Hyprland</dd><dt>shell</dt><dd>smooty</dd><dt data-t>fondo</dt><dd id="nf"></dd></dl><div class="pal" aria-hidden="true"></div></div>
+    <div id="panel"></div>
+  </div>
+    <div class="ctrl"><div data-ta class="fondos" role="group" aria-label="Fondo de la página"><span data-t>Fondo</span></div><div data-ta class="temas" role="group" aria-label="Colores"><span data-t>Colores</span></div></div>
+    <small data-t>Maqueta hecha para esta página. Tocá una isla para abrir su panel, cambiá el fondo o elegí un tema fijo.</small>
+  </div>
+</section>
+
+<section class="band smooty" id="trae"><div class="in">
+  <h2 data-t>Qué trae</h2>
+  <ul class="trae" id="lt"></ul>
+</div></section>
+
+<section class="band noche" id="ia"><div class="in g1">
+  <div><h2 data-t>La inteligencia artificial, donde vos digas</h2><p data-t>Usa un motor local, con Ollama en tu PC, o la nube con tu propia clave: Anthropic, OpenAI, Google Gemini u OpenRouter. En automático, lo privado va siempre al local.</p>
+  <p data-t>Las capturas, el portapapeles y los avisos no salen de tu PC, salvo que vos lo cambies. El dictado es siempre local. La clave se guarda en el llavero del sistema.</p></div>
+  <ul class="chat" id="chat"></ul>
+</div></section>
+
+<section class="band smooty" id="atajos"><div class="in">
+  <div class="tit"><h2 data-t>Atajos</h2><input data-ta id="busca" type="search" placeholder="Buscar un atajo" aria-label="Buscar un atajo"></div>
+  <ul class="tec cols" id="tec"></ul><p id="nada" hidden data-t>No hay atajos con ese nombre.</p>
+  <small data-t>Son los de fábrica. Se cambian en Ajustes, en la sección Atajos.</small>
+</div></section>
+
+<section class="band stack" id="instalar"><div class="in g1">
+  <div><h2 data-t>Instalarla</h2>
+    <div class="cmd"><code>curl -fsSL https://install.craozy.dev/smooty | bash</code><button data-t data-copy>Copiar</button></div>
+    <p data-t>Hace falta un sistema con pacman, como Arch o CachyOS, y al menos uno de los cuatro compositores. Se corre con tu usuario, no como root.</p>
+    <p data-t>Para ver qué haría, sin tocar nada:</p>
+    <div class="cmd"><code>curl -fsSL https://install.craozy.dev/smooty | bash -s -- --dry-run</code><button data-t data-copy>Copiar</button></div>
+    <p data-t>Al final del comando le podés pasar estas opciones:</p>
+    <dl class="lis"><dt><code>--dry-run</code></dt><dd data-t>Muestra lo que haría, sin hacer nada.</dd><dt><code>--no-greeter</code></dt><dd data-t>No cambia la pantalla de inicio de sesión.</dd><dt><code>--yes</code></dt><dd data-t>Responde que sí a todo y al final reinicia.</dd></dl>
+    <p data-t>También la podés elegir dentro de <a href="../gumm/">gumm</a>, como shell del escritorio.</p></div>
+  <ol class="num">
+    <li data-t><b>Baja smooty y revisa el equipo</b>Corta si falta pacman o un compositor.</li>
+    <li data-t><b>Instala lo que falta y compila</b>Si la compilación falla, corta antes de copiar Smooty.</li>
+    <li data-t><b>Configura los compositores</b>Si un archivo tiene cambios tuyos, pregunta y guarda una copia.</li>
+    <li data-t><b>Prepara la pantalla de inicio</b>Si algo falla ahí, entra tuigreet de respaldo, así siempre podés iniciar sesión.</li>
+    <li data-t><b>Te deja la receta para volver atrás</b>Con las copias de lo que reemplazó.</li>
+  </ol>
+</div></section>
+
+<section class="band smooty" id="limites"><div class="in">
+  <h2 data-t>Qué falta</h2>
+  <ul class="lis cols">
+    <li data-t>Los aparatos Bluetooth que piden un PIN pueden no vincularse.</li>
+    <li data-t>Las grabaciones de pantalla van sin audio.</li>
+    <li data-t>En Niri todavía no hay desenfoque.</li>
+    <li data-t>No hay un desinstalador: se vuelve atrás con las copias y la receta.</li>
+  </ul>
+  <p data-t>smooty es de código abierto, con licencia MIT.</p>
+  <div class="btns"><a data-t class="btn" href="https://github.com/craozy/smooty">Código de smooty</a><a data-t class="btn b2" href="https://github.com/craozy/smooty/issues">Avisar un error en smooty</a></div>
+</div></section>
+</main>
+<footer><div class="in"><a data-ta href="../" aria-label="Inicio"><img src="../logo-claro.svg" alt="Craozy" width="200" height="91"></a>
+<nav data-ta aria-label="Enlaces"><a href="https://github.com/craozy">github.com/craozy</a><a data-t href="https://github.com/craozy/gumm/issues">Avisar un error en gumm</a><a data-t href="https://github.com/craozy/smooty/issues">Avisar un error en smooty</a></nav></div></footer>
+
+<script src="../idiomas.js"></script>
+<script src="../base.js"></script>
+<script src="../escritorio.js"></script>
+<script src="smooty.js"></script>
+</body>
+</html>
