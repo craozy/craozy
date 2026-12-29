@@ -1,4 +1,5 @@
 alTraducir.push(()=>{
-  $('#lst').innerHTML=[['Rust','El núcleo de smooty','https://github.com/craozy/smooty/tree/HEAD/core'],['QML','La interfaz de smooty, sobre Quickshell','https://github.com/craozy/smooty/tree/HEAD/shell'],['Go','gumm, con Bubble Tea para las pantallas','https://github.com/craozy/gumm'],['Hyprland','Uno de los cuatro compositores donde anda smooty','https://hypr.land'],['CachyOS','El sistema que instala gumm','https://cachyos.org']].map(([n,d,u])=>`<li><a href="${u}"><b>${n}</b><span>${t(d)}</span></a></li>`).join('');
+  $('#lst').innerHTML=[['QML','Las interfaces de mosaiku y kitty-studio','https://github.com/craozy/mosaiku'],['Shell','hermit, de punta a punta','https://github.com/craozy/hermit'],['Blood','El programa de kitty-studio','https://github.com/craozy/kitty-studio'],['Android','También desarrollo para Android'],['Hyprland','El compositor de mosaiku','https://hypr.land'],['CachyOS','Uno de los sistemas que instala hermit','https://cachyos.org']].map(([n,d,u])=>{const e=u?'a':'div';return `<li><${e}${u?` href="${u}"`:''}><b>${n}</b><span>${t(d)}</span></${e}></li>`}).join('');
+  $('#ventana').src=`kitty-studio/ventana${idioma==='es'?'':'-en'}.webp`;
 });
 iniciar();

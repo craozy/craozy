@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Craozy</title>
-<meta name="description" content="Hago software para Linux: gumm, un instalador de CachyOS para la terminal, y smooty, una shell de escritorio para Wayland.">
+<meta name="description" content="Hago software para Linux: mosaiku, un escritorio para Hyprland; kitty-studio, un estudio de cámara; y hermit, un instalador de Arch, CachyOS y Omarchy.">
 <link rel="canonical" href="https://craozy.dev/">
 <link rel="icon" type="image/png" href="icono.png">
 <link rel="apple-touch-icon" href="icono.png">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://craozy.dev/">
 <meta property="og:title" content="Craozy">
-<meta property="og:description" content="Hago software para Linux: gumm, un instalador de CachyOS para la terminal, y smooty, una shell de escritorio para Wayland.">
+<meta property="og:description" content="Hago software para Linux: mosaiku, un escritorio para Hyprland; kitty-studio, un estudio de cámara; y hermit, un instalador de Arch, CachyOS y Omarchy.">
 <meta property="og:image" content="https://craozy.dev/compartir.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -21,9 +21,9 @@
 </head>
 <body data-raiz="">
 <div class="bar">
-  <div class="izq"><nav data-ta class="isla esp" aria-label="Secciones"><a data-ta href="#inicio" aria-label="Inicio" aria-current="true"><i></i></a><a data-ta href="#gumm" aria-label="gumm"><i></i></a><a data-ta href="#smooty" aria-label="smooty"><i></i></a><a data-ta href="#stack" aria-label="Con qué trabajo"><i></i></a></nav></div>
+  <div class="izq"><nav data-ta class="isla esp" aria-label="Secciones"><a data-ta href="#inicio" aria-label="Inicio" aria-current="true"><i></i></a><a data-ta href="#mosaiku" aria-label="mosaiku"><i></i></a><a data-ta href="#kitty-studio" aria-label="kitty-studio"><i></i></a><a data-ta href="#hermit" aria-label="hermit"><i></i></a><a data-ta href="#stack" aria-label="Con qué trabajo"><i></i></a></nav></div>
   <div class="isla" id="hora"></div>
-  <div class="der"><nav data-ta class="isla pro" aria-label="Proyectos"><a href="gumm/">gumm</a><a href="smooty/">smooty</a><a class="gh" href="https://github.com/craozy">GitHub</a></nav>
+  <div class="der"><nav data-ta class="isla pro tres" aria-label="Proyectos"><a href="https://github.com/craozy/mosaiku">mosaiku</a><a href="https://github.com/craozy/kitty-studio">kitty-studio</a><a href="https://github.com/craozy/hermit">hermit</a><a class="gh" href="https://github.com/craozy">GitHub</a></nav>
   <div class="isla idi"><span aria-hidden="true">ES</span><select id="idioma" data-ta aria-label="Idioma"></select></div></div>
 </div>
 
@@ -34,38 +34,56 @@
   <img data-ta class="mate" src="mate.svg" alt="Un termo cebando un mate" width="300" height="292">
   <div class="txt">
     <h1><img src="logo-oscuro.svg" data-logo="logo-oscuro.svg logo-claro.svg" alt="Craozy" width="540" height="245"><span data-t>Hago software para Linux</span></h1>
-    <p data-t>Un instalador de CachyOS para la terminal y una shell de escritorio para Wayland. Los dos con el código abierto.</p>
-    <div class="btns"><a data-t class="btn" href="gumm/">Ver gumm</a><a data-t class="btn a" href="smooty/">Ver smooty</a></div>
+    <p data-t>Un escritorio para Hyprland, un estudio de cámara y un instalador de Arch, CachyOS y Omarchy. Los tres con el código abierto.</p>
+    <div class="btns"><a class="btn" href="#mosaiku">mosaiku</a><a class="btn a" href="#kitty-studio">kitty-studio</a><a class="btn" href="#hermit">hermit</a></div>
   </div>
   <div data-ta class="fondos" role="group" aria-label="Fondo de la página"><span data-t>Fondo</span></div>
 </section>
 
-<section class="band gumm" id="gumm"><div class="in g1">
-  <div>
-    <img data-ta class="logo" src="gumm.svg" alt="Logo de gumm" width="604" height="528">
-    <h2 data-t>Instalá CachyOS desde la terminal, a tu manera</h2>
-    <p data-t>gumm te lleva por pantallas simples para elegir cada parte del sistema. Al final instala solo lo que marcaste.</p>
-    <div class="cmd"><code>curl -fsSL https://install.craozy.dev/gumm | bash</code><button data-t data-copy>Copiar</button></div>
-    <small data-t>Se corre desde el pendrive de CachyOS, en una PC de 64 bits con UEFI. Instalar un sistema puede borrar datos: hacé una copia antes.</small>
-    <div class="btns"><a data-t class="btn" href="gumm/">Conocer gumm</a><a data-t class="btn b2" href="https://github.com/craozy/gumm">Código de gumm</a></div>
+<section class="band mosaiku" id="mosaiku"><div class="in">
+  <div class="s1">
+    <div><img class="logo" src="mosaiku/logo.svg" alt="mosaiku" width="486" height="66"><h2 data-t>Un escritorio Material 3 Expressive para Hyprland</h2></div>
+    <div><p data-t>Barra, dock, lanzador, panel de control, widgets, bloqueo y pantalla de acceso. Las figuras cambian de forma y los colores salen de tu fondo.</p>
+    <div class="cmd"><code>git clone https://github.com/craozy/mosaiku.git &amp;&amp; cd mosaiku &amp;&amp; ./install.sh</code><button data-t data-copy>Copiar</button></div>
+    <small data-t>Para Arch y derivados, con Hyprland 0.57 o posterior. El instalador muestra lo que va a hacer y no cambia nada hasta que lo confirmás.</small>
+    <div class="btns"><a data-t class="btn" href="https://github.com/craozy/mosaiku">Código de mosaiku</a></div></div>
   </div>
-  <picture class="demo"><source srcset="demo.png" media="(prefers-reduced-motion:reduce)"><img data-ta src="demo.gif" width="1040" height="848" alt="Recorrido por las pantallas de gumm, de la bienvenida a la instalación"></picture>
+  <img data-ta class="foto" src="mosaiku/escritorio.webp" alt="El escritorio de mosaiku: barra, widgets y dock sobre una aurora" width="1600" height="900">
+  <ul class="fotos">
+    <li><img data-ta loading="lazy" src="mosaiku/panel.webp" alt="Panel de control de mosaiku" width="900" height="506"><span data-t>Panel de control</span></li>
+    <li><img data-ta loading="lazy" src="mosaiku/claro.webp" alt="mosaiku en modo claro, con el lanzador haciendo una cuenta" width="900" height="506"><span data-t>Modo claro y lanzador</span></li>
+    <li><img data-ta loading="lazy" src="mosaiku/crear.webp" alt="Creando un fondo en mosaiku" width="900" height="506"><span data-t>Fondos que se crean solos</span></li>
+  </ul>
 </div></section>
 
-<section class="band smooty" id="smooty"><div class="in">
-  <div class="s1">
-    <div><picture class="logos"><source srcset="smooty/logo-oscuro.svg" media="(prefers-color-scheme:dark)"><img src="smooty/logo-claro.svg" alt="smooty" width="1422" height="330"></picture><h2 data-t>Una shell de escritorio para Wayland</h2></div>
-    <div><p data-t>Pone la barra, los paneles, el lanzador, el bloqueo y los ajustes. Saca los colores del fondo de pantalla y anda en Hyprland, Niri, Sway y Mango.</p>
-    <div class="cmd"><code>curl -fsSL https://install.craozy.dev/smooty | bash</code><button data-t data-copy>Copiar</button></div>
-    <small data-t>Hace falta un sistema con pacman, como Arch o CachyOS, y al menos uno de los cuatro compositores. Se corre con tu usuario, no como root.</small>
-    <div class="btns"><a data-t class="btn" href="smooty/">Conocer smooty</a><a data-t class="btn b2" href="https://github.com/craozy/smooty">Código de smooty</a></div></div>
+<section class="band kitty" id="kitty-studio"><div class="in g1">
+  <div>
+    <img data-ta class="logo" src="kitty-studio/logo.svg" alt="Logo de kitty-studio" width="256" height="256">
+    <h2 data-t>Un estudio de cámara para Elgato Facecam en Linux</h2>
+    <p data-t>Vista en vivo, grabación hasta 4K, fondo desenfocado sin pantalla verde y un prompter que sigue tu voz. Todo se procesa en tu equipo.</p>
+    <p data-t>También funciona como cámara virtual en Discord, OBS y el navegador.</p>
+    <small data-t>Desarrollado con una Facecam 4K; otros modelos no se probaron. La captura muestra la interfaz real con un dibujo en lugar de la cámara.</small>
+    <div class="btns"><a data-t class="btn" href="https://github.com/craozy/kitty-studio">Código de kitty-studio</a><a data-t class="btn b2" href="https://github.com/craozy/kitty-studio/blob/HEAD/README.es.md">Cómo instalarlo</a></div>
   </div>
-  <div class="pc" id="pc">
-    <div class="b"><button data-t data-p="mus">Música</button><button data-p="dash" class="hh"></button><button data-t data-p="ctl">Control</button></div>
-    <div class="win"><b>~ ❯</b> fastfetch<dl><dt data-t>sistema</dt><dd>CachyOS</dd><dt data-t>gestor</dt><dd>Hyprland</dd><dt>shell</dt><dd>smooty</dd><dt data-t>fondo</dt><dd id="nf"></dd></dl><div class="pal" aria-hidden="true"></div></div>
-    <div id="panel"></div>
+  <img data-ta class="foto" id="ventana" src="kitty-studio/ventana.webp" alt="La ventana de kitty-studio, con los controles de imagen y el prompter" width="1360" height="860">
+</div></section>
+
+<section class="band hermit" id="hermit"><div class="in g1 rev">
+  <div class="term" aria-hidden="true"><header><span>hermit</span><span><i></i><i></i><i></i></span></header><div><pre> <em>√</em> Liberar los discos          0:03
+ <em>√</em> Particionar y formatear     0:06
+ <b>►</b> Instalar paquetes           4:12
+ · Configurar el sistema
+ · Instalar el arranque
+
+ <b>████████████</b><s>░░░░░░░░░░░░░░░░░░</s> 2 de 5</pre></div></div>
+  <div>
+    <picture class="logos"><source srcset="hermit/logo-oscuro.svg" media="(prefers-color-scheme:dark)"><img src="hermit/logo-claro.svg" alt="hermit" width="792" height="180"></picture>
+    <h2 data-t>Cambiá de Linux sin ISO ni pendrive</h2>
+    <p data-t>hermit pregunta todo en la terminal, se muda a la RAM y desde ahí reinstala el disco con Arch, CachyOS u Omarchy. Puede cifrarlo y convivir con Windows.</p>
+    <div class="cmd"><code>curl -fsSL https://raw.githubusercontent.com/craozy/hermit/main/get.sh | bash -s -- --dry-run</code><button data-t data-copy>Copiar</button></div>
+    <small data-t>Este comando solo simula: hace las preguntas y muestra lo que haría, sin tocar los discos. La instalación completa está probada en máquinas virtuales y todavía no en una PC real: si la usás, hacé una copia de tus datos antes.</small>
+    <div class="btns"><a data-t class="btn" href="https://github.com/craozy/hermit">Código de hermit</a></div>
   </div>
-  <div class="bajo"><div data-ta class="fondos" role="group" aria-label="Fondo del escritorio"></div><small data-t>Maqueta hecha para esta página. Tocá una isla para abrir su panel o cambiá el fondo.</small></div>
 </div></section>
 
 <section class="band stack" id="stack"><div class="in">
@@ -74,11 +92,10 @@
 </div></section>
 </main>
 <footer><div class="in"><a data-ta href="./" aria-label="Inicio"><img src="logo-claro.svg" alt="Craozy" width="200" height="91"></a>
-<nav data-ta aria-label="Enlaces"><a href="https://github.com/craozy">github.com/craozy</a><a data-t href="https://github.com/craozy/gumm/issues">Avisar un error en gumm</a><a data-t href="https://github.com/craozy/smooty/issues">Avisar un error en smooty</a></nav></div></footer>
+<nav data-ta aria-label="Enlaces"><a href="https://github.com/craozy">github.com/craozy</a><a data-t href="https://github.com/craozy/mosaiku/issues">Avisar un error en mosaiku</a><a data-t href="https://github.com/craozy/kitty-studio/issues">Avisar un error en kitty-studio</a><a data-t href="https://github.com/craozy/hermit/issues">Avisar un error en hermit</a></nav></div></footer>
 
 <script src="idiomas.js"></script>
 <script src="base.js"></script>
-<script src="escritorio.js"></script>
 <script src="inicio.js"></script>
 </body>
 </html>
