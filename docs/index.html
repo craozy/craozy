@@ -44,7 +44,7 @@
   <div class="s1">
     <div><img class="logo" src="mosaiku/logo.svg" alt="mosaiku" width="486" height="66"><h2 data-t>Un escritorio Material 3 Expressive para Hyprland</h2></div>
     <div><p data-t>Barra, dock, lanzador, panel de control, widgets, bloqueo y pantalla de acceso. Las figuras cambian de forma y los colores salen de tu fondo.</p>
-    <div class="cmd"><code>git clone https://github.com/craozy/mosaiku.git &amp;&amp; cd mosaiku &amp;&amp; ./install.sh</code><button data-t data-copy>Copiar</button></div>
+    <div class="cmd"><code>curl -fsSL https://install.craozy.dev/mosaiku | bash</code><button data-t data-copy>Copiar</button></div>
     <small data-t>Para Arch y derivados, con Hyprland 0.57 o posterior. El instalador muestra lo que va a hacer y no cambia nada hasta que lo confirmás.</small>
     <div class="btns"><a data-t class="btn" href="https://github.com/craozy/mosaiku">Código de mosaiku</a></div></div>
   </div>
@@ -61,9 +61,9 @@
     <img data-ta class="logo" src="kitty-studio/logo.svg" alt="Logo de kitty-studio" width="256" height="256">
     <h2 data-t>Un estudio de cámara para Elgato Facecam en Linux</h2>
     <p data-t>Vista en vivo, grabación hasta 4K, fondo desenfocado sin pantalla verde y un prompter que sigue tu voz. Todo se procesa en tu equipo.</p>
-    <p data-t>También funciona como cámara virtual en Discord, OBS y el navegador.</p>
-    <small data-t>Desarrollado con una Facecam 4K; otros modelos no se probaron. La captura muestra la interfaz real con un dibujo en lugar de la cámara.</small>
-    <div class="btns"><a data-t class="btn" href="https://github.com/craozy/kitty-studio">Código de kitty-studio</a><a data-t class="btn b2" href="https://github.com/craozy/kitty-studio/blob/HEAD/README.es.md">Cómo instalarlo</a></div>
+    <div class="cmd"><code>curl -fsSL https://install.craozy.dev/kitty-studio | bash</code><button data-t data-copy>Copiar</button></div>
+    <small data-t>Para Arch y derivados, en una PC de 64 bits con AVX2. Desarrollado con una Facecam 4K; otros modelos no se probaron. La captura muestra la interfaz real con un dibujo en lugar de la cámara.</small>
+    <div class="btns"><a data-t class="btn" href="https://github.com/craozy/kitty-studio">Código de kitty-studio</a><a data-t class="btn b2" href="https://github.com/craozy/kitty-studio/blob/HEAD/README.es.md">Cómo se usa</a></div>
   </div>
   <img data-ta class="foto" id="ventana" src="kitty-studio/ventana.webp" alt="La ventana de kitty-studio, con los controles de imagen y el prompter" width="1360" height="860">
 </div></section>
@@ -80,7 +80,7 @@
     <picture class="logos"><source srcset="hermit/logo-oscuro.svg" media="(prefers-color-scheme:dark)"><img src="hermit/logo-claro.svg" alt="hermit" width="792" height="180"></picture>
     <h2 data-t>Cambiá de Linux sin ISO ni pendrive</h2>
     <p data-t>hermit pregunta todo en la terminal, se muda a la RAM y desde ahí reinstala el disco con Arch, CachyOS u Omarchy. Puede cifrarlo y convivir con Windows.</p>
-    <div class="cmd"><code>curl -fsSL https://raw.githubusercontent.com/craozy/hermit/main/get.sh | bash -s -- --dry-run</code><button data-t data-copy>Copiar</button></div>
+    <div class="cmd"><code>curl -fsSL https://install.craozy.dev/hermit | bash -s -- --dry-run</code><button data-t data-copy>Copiar</button></div>
     <small data-t>Este comando solo simula: hace las preguntas y muestra lo que haría, sin tocar los discos. La instalación completa está probada en máquinas virtuales y todavía no en una PC real: si la usás, hacé una copia de tus datos antes.</small>
     <div class="btns"><a data-t class="btn" href="https://github.com/craozy/hermit">Código de hermit</a></div>
   </div>
