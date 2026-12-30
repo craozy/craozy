@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # Instalador de una línea de Poppy:
-#   curl -fsSL https://craozy.dev/install/poppy.sh | bash
+#   curl -fsSL https://install.craozy.dev/poppy | bash
 # Para pasarle opciones:
-#   curl -fsSL https://craozy.dev/install/poppy.sh | bash -s -- --dry-run
+#   curl -fsSL https://install.craozy.dev/poppy | bash -s -- --dry-run
 #
 # Baja el repo de Poppy y abre su instalador guiado. La carpeta queda guardada: Poppy
 # funciona desde ahí. Volver a correrlo lo actualiza y conserva tus datos.
