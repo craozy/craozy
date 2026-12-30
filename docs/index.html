@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Craozy</title>
-<meta name="description" content="Hago software para Linux: mosaiku, un escritorio para Hyprland; kitty-studio, un estudio de cámara; y hermit, un instalador de Arch, CachyOS y Omarchy.">
+<meta name="description" content="Hago software para Linux: mosaiku, un escritorio para Hyprland; kitty-studio, un estudio de cámara; hermit, un instalador de Arch, CachyOS y Omarchy; y Poppy, un asistente de voz de escritorio.">
 <link rel="canonical" href="https://craozy.dev/">
 <link rel="icon" type="image/png" href="icono.png">
 <link rel="apple-touch-icon" href="icono.png">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://craozy.dev/">
 <meta property="og:title" content="Craozy">
-<meta property="og:description" content="Hago software para Linux: mosaiku, un escritorio para Hyprland; kitty-studio, un estudio de cámara; y hermit, un instalador de Arch, CachyOS y Omarchy.">
+<meta property="og:description" content="Hago software para Linux: mosaiku, un escritorio para Hyprland; kitty-studio, un estudio de cámara; hermit, un instalador de Arch, CachyOS y Omarchy; y Poppy, un asistente de voz de escritorio.">
 <meta property="og:image" content="https://craozy.dev/compartir.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -21,9 +21,9 @@
 </head>
 <body data-raiz="">
 <div class="bar">
-  <div class="izq"><nav data-ta class="isla esp" aria-label="Secciones"><a data-ta href="#inicio" aria-label="Inicio" aria-current="true"><i></i></a><a data-ta href="#mosaiku" aria-label="mosaiku"><i></i></a><a data-ta href="#kitty-studio" aria-label="kitty-studio"><i></i></a><a data-ta href="#hermit" aria-label="hermit"><i></i></a><a data-ta href="#stack" aria-label="Con qué trabajo"><i></i></a></nav></div>
+  <div class="izq"><nav data-ta class="isla esp" aria-label="Secciones"><a data-ta href="#inicio" aria-label="Inicio" aria-current="true"><i></i></a><a data-ta href="#mosaiku" aria-label="mosaiku"><i></i></a><a data-ta href="#kitty-studio" aria-label="kitty-studio"><i></i></a><a data-ta href="#hermit" aria-label="hermit"><i></i></a><a data-ta href="#poppy" aria-label="Poppy"><i></i></a><a data-ta href="#stack" aria-label="Con qué trabajo"><i></i></a></nav></div>
   <div class="isla" id="hora"></div>
-  <div class="der"><nav data-ta class="isla pro tres" aria-label="Proyectos"><a href="https://github.com/craozy/mosaiku">mosaiku</a><a href="https://github.com/craozy/kitty-studio">kitty-studio</a><a href="https://github.com/craozy/hermit">hermit</a><a class="gh" href="https://github.com/craozy">GitHub</a></nav>
+  <div class="der"><nav data-ta class="isla pro tres" aria-label="Proyectos"><a href="https://github.com/craozy/mosaiku">mosaiku</a><a href="https://github.com/craozy/kitty-studio">kitty-studio</a><a href="https://github.com/craozy/hermit">hermit</a><a href="https://github.com/craozy/poppy">Poppy</a><a class="gh" href="https://github.com/craozy">GitHub</a></nav>
   <div class="isla idi"><span aria-hidden="true">ES</span><select id="idioma" data-ta aria-label="Idioma"></select></div></div>
 </div>
 
@@ -34,8 +34,8 @@
   <img data-ta class="mate" src="mate.svg" alt="Un termo cebando un mate" width="300" height="292">
   <div class="txt">
     <h1><img src="logo-oscuro.svg" data-logo="logo-oscuro.svg logo-claro.svg" alt="Craozy" width="540" height="245"><span data-t>Hago software para Linux</span></h1>
-    <p data-t>Un escritorio para Hyprland, un estudio de cámara y un instalador de Arch, CachyOS y Omarchy. Los tres con el código abierto.</p>
-    <div class="btns"><a class="btn" href="#mosaiku">mosaiku</a><a class="btn a" href="#kitty-studio">kitty-studio</a><a class="btn" href="#hermit">hermit</a></div>
+    <p data-t>Un escritorio para Hyprland, un estudio de cámara, un asistente de voz y un instalador de Arch, CachyOS y Omarchy. Todos con el código abierto.</p>
+    <div class="btns"><a class="btn" href="#mosaiku">mosaiku</a><a class="btn a" href="#kitty-studio">kitty-studio</a><a class="btn" href="#hermit">hermit</a><a class="btn a" href="#poppy">Poppy</a></div>
   </div>
   <div data-ta class="fondos" role="group" aria-label="Fondo de la página"><span data-t>Fondo</span></div>
 </section>
@@ -86,13 +86,25 @@
   </div>
 </div></section>
 
+<section class="band poppy" id="poppy"><div class="in g1">
+  <div>
+    <h2>Poppy</h2>
+    <h3 data-t>Un asistente de voz para tu escritorio, en español</h3>
+    <p data-t>Una pantallita redonda con cara que se despierta cuando le decís «Hola Poppy». Maneja la luz, el aire y el robot aspirador, y contesta preguntas. La voz y la IA corren en tu PC.</p>
+    <div class="cmd"><code>curl -fsSL https://craozy.dev/install/poppy.sh | bash</code><button data-t data-copy>Copiar</button></div>
+    <small data-t>Para Linux con systemd, con una placa Waveshare ESP32-S3-Touch-LCD-1.85C. Necesita unos 30 GB libres, y conviene tener una placa de video AMD o NVIDIA. La instalación automática completa todavía no se probó en una PC nueva.</small>
+    <div class="btns"><a data-t class="btn" href="https://github.com/craozy/poppy">Código de Poppy</a><a data-t class="btn b2" href="https://github.com/craozy/poppy/blob/HEAD/README.es.md">Cómo se usa</a></div>
+  </div>
+  <picture class="cara"><source srcset="poppy/poppy-still.svg" media="(prefers-reduced-motion:reduce)"><img data-ta src="poppy/poppy.svg" alt="La cara animada de Poppy: parpadea, se duerme, se despierta y escucha" width="388" height="388"></picture>
+</div></section>
+
 <section class="band stack" id="stack"><div class="in">
   <h2 data-t>Con qué trabajo</h2>
   <ul id="lst"></ul>
 </div></section>
 </main>
 <footer><div class="in"><a data-ta href="./" aria-label="Inicio"><img src="logo-claro.svg" alt="Craozy" width="200" height="91"></a>
-<nav data-ta aria-label="Enlaces"><a href="https://github.com/craozy">github.com/craozy</a><a data-t href="https://github.com/craozy/mosaiku/issues">Avisar un error en mosaiku</a><a data-t href="https://github.com/craozy/kitty-studio/issues">Avisar un error en kitty-studio</a><a data-t href="https://github.com/craozy/hermit/issues">Avisar un error en hermit</a></nav></div></footer>
+<nav data-ta aria-label="Enlaces"><a href="https://github.com/craozy">github.com/craozy</a><a data-t href="https://github.com/craozy/mosaiku/issues">Avisar un error en mosaiku</a><a data-t href="https://github.com/craozy/kitty-studio/issues">Avisar un error en kitty-studio</a><a data-t href="https://github.com/craozy/hermit/issues">Avisar un error en hermit</a><a data-t href="https://github.com/craozy/poppy/issues">Avisar un error en Poppy</a></nav></div></footer>
 
 <script src="idiomas.js"></script>
 <script src="base.js"></script>

@@ -18,7 +18,7 @@ const TEXTOS={
 'Un termo cebando un mate':['A thermos pouring water into a mate gourd','Uma garrafa térmica servindo um mate'],
 'Hago software para Linux':['I make software for Linux','Faço software para Linux'],
 // Proyectos de la portada
-'Un escritorio para Hyprland, un estudio de cámara y un instalador de Arch, CachyOS y Omarchy. Los tres con el código abierto.':['A desktop for Hyprland, a camera studio and an installer for Arch, CachyOS and Omarchy. The code for all three is open.','Um desktop para Hyprland, um estúdio de câmera e um instalador do Arch, CachyOS e Omarchy. Os três com código aberto.'],
+'Un escritorio para Hyprland, un estudio de cámara, un asistente de voz y un instalador de Arch, CachyOS y Omarchy. Todos con el código abierto.':['A desktop for Hyprland, a camera studio, a voice assistant and an installer for Arch, CachyOS and Omarchy. The code for all of them is open.','Um desktop para Hyprland, um estúdio de câmera, um assistente de voz e um instalador do Arch, CachyOS e Omarchy. Todos com o código aberto.'],
 'Un escritorio Material 3 Expressive para Hyprland':['A Material 3 Expressive desktop for Hyprland','Um desktop Material 3 Expressive para Hyprland'],
 'Barra, dock, lanzador, panel de control, widgets, bloqueo y pantalla de acceso. Las figuras cambian de forma y los colores salen de tu fondo.':['Bar, dock, launcher, control panel, widgets, lock screen and sign-in screen. Shapes morph, and the colors come from your wallpaper.','Barra, dock, lançador, painel de controle, widgets, bloqueio e tela de login. As figuras mudam de forma e as cores vêm do seu papel de parede.'],
 'Para Arch y derivados, con Hyprland 0.57 o posterior. El instalador muestra lo que va a hacer y no cambia nada hasta que lo confirmás.':['For Arch and derivatives, with Hyprland 0.57 or later. The installer shows what it is going to do and changes nothing until you confirm.','Para Arch e derivados, com Hyprland 0.57 ou posterior. O instalador mostra o que vai fazer e não muda nada até você confirmar.'],
@@ -49,6 +49,12 @@ const TEXTOS={
 'Uno de los sistemas que instala hermit':['One of the systems hermit installs','Um dos sistemas que o hermit instala'],
 'Avisar un error en mosaiku':['Report a mosaiku bug','Relatar um erro no mosaiku'],
 'Avisar un error en kitty-studio':['Report a kitty-studio bug','Relatar um erro no kitty-studio'],
+'Un asistente de voz para tu escritorio, en español':['A voice assistant for your desk, in Spanish','Um assistente de voz para a sua mesa, em espanhol'],
+'Una pantallita redonda con cara que se despierta cuando le decís «Hola Poppy». Maneja la luz, el aire y el robot aspirador, y contesta preguntas. La voz y la IA corren en tu PC.':['A little round screen with a face that wakes up when you say “Hola Poppy”. It controls the light, the air conditioning and the robot vacuum, and answers questions. Voice and AI run on your PC.','Uma telinha redonda com rosto que acorda quando você diz “Hola Poppy”. Controla a luz, o ar-condicionado e o robô aspirador, e responde perguntas. A voz e a IA rodam no seu PC.'],
+'Para Linux con systemd, con una placa Waveshare ESP32-S3-Touch-LCD-1.85C. Necesita unos 30 GB libres, y conviene tener una placa de video AMD o NVIDIA. La instalación automática completa todavía no se probó en una PC nueva.':['For Linux with systemd, with a Waveshare ESP32-S3-Touch-LCD-1.85C board. It needs about 30 GB free, and an AMD or NVIDIA graphics card helps. The full automatic install has not been tested on a new PC yet.','Para Linux com systemd, com uma placa Waveshare ESP32-S3-Touch-LCD-1.85C. Precisa de uns 30 GB livres, e é recomendável ter uma placa de vídeo AMD ou NVIDIA. A instalação automática completa ainda não foi testada em um PC novo.'],
+'Código de Poppy':['Poppy source code','Código do Poppy'],
+'La cara animada de Poppy: parpadea, se duerme, se despierta y escucha':['The animated face of Poppy: it blinks, falls asleep, wakes up and listens','O rosto animado do Poppy: pisca, dorme, acorda e escuta'],
+'Avisar un error en Poppy':['Report a Poppy bug','Relatar um erro no Poppy'],
 'Avisar un error en hermit':['Report a hermit bug','Relatar um erro no hermit'],
 // gumm
 'Logo de gumm':['gumm logo','Logo do gumm'],
