@@ -214,9 +214,9 @@ small{display:block;font-size:15px;margin-top:10px}
 .hermit .cmd{background:#071720;color:#dff4fd}.hermit .cmd button{background:#ff5f87;color:#2b0010}
 .hermit .term{position:static;border-color:#071720;background:#071720;color:#dff4fd}.hermit .term header{background:#5fc3f0;color:#06202d}
 .poppy{background:light-dark(#fff0c2,#2a2005);color:light-dark(#2e2300,#fff0c2)}
-.poppy h3{margin:0 0 14px;font-size:clamp(20px,2.2vw,28px)}.poppy .btn{background:light-dark(#2e2300,#ffc800);color:light-dark(#fff,#2e2300)}
+.poppy h3{margin:0;font-size:clamp(20px,2.2vw,28px)}.poppy .btn{background:light-dark(#2e2300,#ffc800);color:light-dark(#fff,#2e2300)}
 .poppy .cmd{background:#1a1400;color:#fff0c2}.poppy .cmd button{background:#00dc78;color:#00351d}
-.poppy .cara{justify-self:center;width:min(388px,80%)}.poppy .cara img{width:100%;height:auto;display:block}
+.poppy .s1{align-items:center;margin-bottom:0}.poppy .cara img{width:min(150px,35%);height:auto;display:block;margin-bottom:22px}
 .term pre{margin:0;font-size:clamp(11px,1.25vw,15px);line-height:1.8;overflow:hidden}.term em{font-style:normal;color:#5fc3f0}.term pre b{color:#ff5f87}.term s{text-decoration:none;opacity:.4}
 #lst div{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr);gap:20px;align-items:baseline;padding:12px 0;border-top:3px solid var(--sink)}
 @media(min-width:621px) and (max-width:1100px){.txt .btns{gap:6px;max-width:none}.txt .btn{padding:0 14px;font-size:15px}}
